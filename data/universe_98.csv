@@ -1,0 +1,101 @@
+Stock,Sector ETF,Original 30,Company,CIK,Price available
+AAPL,XLK,True,Apple Inc.,320193,True
+MSFT,XLK,True,Microsoft,789019,True
+NVDA,XLK,True,Nvidia,1045810,True
+ORCL,XLK,True,Oracle Corporation,1341439,True
+ADBE,XLK,True,Adobe Inc.,796343,True
+ACN,XLK,False,Accenture,1467373,True
+ADP,XLK,False,Automatic Data Processing,8670,True
+ADSK,XLK,False,Autodesk,769397,True
+AKAM,XLK,False,Akamai Technologies,1086222,True
+AMAT,XLK,False,Applied Materials,6951,True
+AMD,XLK,False,Advanced Micro Devices,2488,True
+AVGO,XLK,False,Broadcom,1730168,True
+CSCO,XLK,False,Cisco,858877,True
+IBM,XLK,False,IBM,51143,True
+INTC,XLK,False,Intel,50863,True
+MU,XLK,False,Micron Technology,723125,True
+TXN,XLK,False,Texas Instruments,97476,True
+JPM,XLF,True,JPMorgan Chase,19617,True
+BAC,XLF,True,Bank of America,70858,True
+GS,XLF,True,Goldman Sachs,886982,True
+MS,XLF,True,Morgan Stanley,895421,True
+WFC,XLF,True,Wells Fargo,72971,True
+AIG,XLF,False,American International Group,5272,True
+AXP,XLF,False,American Express,4962,True
+BLK,XLF,False,BlackRock,2012383,True
+BK,XLF,False,THE BANK OF NEW YORK MELLON CORPORATION,1390777,False
+C,XLF,False,Citigroup,831001,True
+CB,XLF,False,Chubb Limited,896159,True
+COF,XLF,False,Capital One,927628,True
+MET,XLF,False,MetLife,1099219,True
+PNC,XLF,False,PNC Financial Services,713676,True
+SCHW,XLF,False,Charles Schwab Corporation,316709,True
+TFC,XLF,False,Truist Financial,92230,True
+USB,XLF,False,U.S. Bancorp,36104,True
+JNJ,XLV,True,Johnson & Johnson,200406,True
+PFE,XLV,True,Pfizer,78003,True
+MRK,XLV,True,Merck & Co.,310158,True
+UNH,XLV,True,UnitedHealth Group,731766,True
+AMGN,XLV,True,Amgen,318154,True
+ABT,XLV,False,Abbott Laboratories,1800,True
+BMY,XLV,False,Bristol Myers Squibb,14272,True
+CI,XLV,False,Cigna,1739940,True
+CVS,XLV,False,CVS Health,64803,True
+DHR,XLV,False,Danaher Corporation,313616,True
+EW,XLV,False,Edwards Lifesciences,1099800,True
+GILD,XLV,False,Gilead Sciences,882095,True
+LLY,XLV,False,Lilly (Eli),59478,True
+MDT,XLV,False,Medtronic,1613103,True
+SYK,XLV,False,Stryker Corporation,310764,True
+TMO,XLV,False,Thermo Fisher Scientific,97745,True
+ZTS,XLV,False,Zoetis,1555280,True
+AMZN,XLY,True,Amazon,1018724,True
+HD,XLY,True,Home Depot (The),354950,True
+MCD,XLY,True,McDonald's,63908,True
+NKE,XLY,True,"Nike, Inc.",320187,True
+SBUX,XLY,True,Starbucks,829224,True
+AZO,XLY,False,AutoZone,866787,True
+BKNG,XLY,False,Booking Holdings,1075531,True
+CMG,XLY,False,Chipotle Mexican Grill,1058090,True
+F,XLY,False,Ford Motor Company,37996,True
+GM,XLY,False,General Motors,1467858,True
+LOW,XLY,False,Lowe's,60667,True
+MAR,XLY,False,Marriott International,1048286,True
+ORLY,XLY,False,O'Reilly Automotive,898173,True
+ROST,XLY,False,Ross Stores,745732,True
+TJX,XLY,False,TJX Companies,109198,True
+TSLA,XLY,False,"Tesla, Inc.",1318605,True
+YUM,XLY,False,Yum! Brands,1041061,True
+PG,XLP,True,Procter & Gamble,80424,True
+KO,XLP,True,Coca-Cola Company (The),21344,True
+PEP,XLP,True,PepsiCo,77476,True
+WMT,XLP,True,Walmart,104169,True
+COST,XLP,True,Costco,909832,True
+ADM,XLP,False,Archer Daniels Midland,7084,True
+CHD,XLP,False,Church & Dwight,313927,True
+CL,XLP,False,Colgate-Palmolive,21665,True
+CLX,XLP,False,Clorox,21076,True
+CPB,XLP,False,CAMPBELL'S Co,16732,True
+GIS,XLP,False,General Mills,40704,True
+HSY,XLP,False,Hershey Company (The),47111,True
+KMB,XLP,False,Kimberly-Clark,55785,True
+KR,XLP,False,Kroger,56873,True
+MDLZ,XLP,False,Mondelez International,1103982,True
+TSN,XLP,False,Tyson Foods,100493,True
+XOM,XLE,True,ExxonMobil,2115436,True
+CVX,XLE,True,Chevron Corporation,93410,True
+COP,XLE,True,ConocoPhillips,1163165,True
+SLB,XLE,True,Schlumberger,87347,True
+EOG,XLE,True,EOG Resources,821189,True
+APA,XLE,False,APA Corporation,1841666,True
+BKR,XLE,False,Baker Hughes,1701605,True
+CTRA,XLE,False,COTERRA ENERGY INC.,858470,False
+DVN,XLE,False,Devon Energy,1090012,True
+HAL,XLE,False,Halliburton,45012,True
+KMI,XLE,False,Kinder Morgan,1506307,True
+MPC,XLE,False,Marathon Petroleum,1510295,True
+OXY,XLE,False,Occidental Petroleum,797468,True
+PSX,XLE,False,Phillips 66,1534701,True
+VLO,XLE,False,Valero Energy,1035002,True
+WMB,XLE,False,Williams Companies,107263,True

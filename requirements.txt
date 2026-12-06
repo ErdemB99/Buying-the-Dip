@@ -1,0 +1,6 @@
+jupyterlab
+numpy>=1.26
+pandas>=2.1
+matplotlib>=3.8
+scikit-learn>=1.4
+openai>=1.30  # only for gpt/rate_headlines.py
